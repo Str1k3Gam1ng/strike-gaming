@@ -106,7 +106,7 @@ h1,h2,h3{font-family:var(--disp);line-height:1.12;letter-spacing:-.01em}
 :root{--chip:rgba(14,42,25,.07);--solid:rgba(255,255,255,.38);--glass:rgba(255,255,255,.42);--glass-edge:rgba(255,255,255,.8);--pill:rgba(255,255,255,.75);--hi:rgba(255,255,255,.9);--shadow:rgba(14,42,25,.2);--glow1:rgba(22,162,72,.34);--glow2:rgba(107,229,143,.5)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--chip:rgba(255,255,255,.12);--solid:rgba(24,48,34,.45);--glass:rgba(24,48,34,.45);--glass-edge:rgba(255,255,255,.16);--pill:rgba(255,255,255,.16);--hi:rgba(255,255,255,.24);--shadow:rgba(0,0,0,.55);--glow1:rgba(61,220,107,.22);--glow2:rgba(22,162,72,.32)}}
 :root[data-theme="dark"]{--chip:rgba(255,255,255,.12);--solid:rgba(24,48,34,.45);--glass:rgba(24,48,34,.45);--glass-edge:rgba(255,255,255,.16);--pill:rgba(255,255,255,.16);--hi:rgba(255,255,255,.24);--shadow:rgba(0,0,0,.55);--glow1:rgba(61,220,107,.22);--glow2:rgba(22,162,72,.32)}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(55% 35% at 12% 8%,var(--glow1),transparent 70%),radial-gradient(50% 35% at 95% 45%,var(--glow2),transparent 70%),radial-gradient(60% 40% at 25% 95%,var(--glow1),transparent 70%)}
+body::before{content:"";position:fixed;top:calc(-1 * env(safe-area-inset-top,0px));left:0;right:0;bottom:0;z-index:-1;background:radial-gradient(55% 35% at 12% 8%,var(--glow1),transparent 70%),radial-gradient(50% 35% at 95% 45%,var(--glow2),transparent 70%),radial-gradient(60% 40% at 25% 95%,var(--glow1),transparent 70%)}
 .nav [role="tablist"],.rows,.feed li{background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.03)),var(--glass);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border:1px solid var(--glass-edge);box-shadow:inset 0 1px 0 var(--hi),inset 0 -1px 0 rgba(255,255,255,.06),0 10px 30px var(--shadow)}
 .feed li{padding:12px 12px 12px 16px;margin-bottom:12px;border-radius:22px}
 .feed li:last-child{border-bottom:1px solid var(--glass-edge)}
@@ -476,6 +476,7 @@ body.menu{overflow:hidden;overscroll-behavior:none}
 nav.nav .vinfo{border-top-color:rgba(14,42,25,.22)!important}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav.nav .vinfo{border-top-color:rgba(255,255,255,.22)!important}}
 :root[data-theme="dark"] nav.nav .vinfo{border-top-color:rgba(255,255,255,.22)!important}
+html{background:var(--bg)}
 </style>
 </head>
 <body>
